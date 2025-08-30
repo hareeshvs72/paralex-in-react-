@@ -1,0 +1,56 @@
+
+#textblock {
+  background-color: #001521;
+  height: auto;
+  padding: 120px ;
+  height: auto;
+}
+
+#textblock-container {
+  width: 50%;
+  margin: 0 auto;
+  padding-top: 70px;
+  padding: 60px 0;
+}
+
+#textblock-title {
+  color: #1b6fff;
+  font-size: 35px;
+  font-weight: 600;
+  font-family: "Helvetica Neue";
+}
+
+#textblock-content {
+   color: #1b6fff;
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+
+#text{
+ color: #1b6fff;
+ text-shadow: 0 2px 5px #1b6fff;
+}
+
+#textblock-devsense {
+  text-decoration: none;
+ color: #1b6fff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Container for Parallax */
+#container {
+ 
+  overflow: hidden;
+  font-family: "Helvetica Neue", sans-serif;
+}
+
